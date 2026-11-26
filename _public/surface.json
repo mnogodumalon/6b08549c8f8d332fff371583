@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "veranstaltung-anmelden",
+      "component": "VeranstaltungAnmelden",
+      "title": "Zur Veranstaltung anmelden",
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel",
+        "secondary_field": "datum"
+      },
+      "door_per_record": true,
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "datum",
+            "ort"
+          ],
+          "max_records": 100
+        },
+        {
+          "entity": "anmeldungen",
+          "op": "create",
+          "fields": [
+            "veranstaltung",
+            "vorname",
+            "nachname",
+            "anzahl_personen"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mitglied-werden",
+      "component": "MitgliedWerden",
+      "title": "Mitglied werden",
+      "endpoints": [
+        {
+          "entity": "mitglied_werden",
+          "op": "create",
+          "fields": [
+            "vorname",
+            "nachname",
+            "email",
+            "sportart"
+          ]
+        }
+      ]
+    }
+  ]
+}

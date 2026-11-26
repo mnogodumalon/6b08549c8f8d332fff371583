@@ -1,18 +1,30 @@
 {
   "pages": {
     "en": {
+      "Absenden": "Submit",
       "Alle Veranstaltungen": "All events",
       "Als Nächstes: {0} ({1}) mit {2}.": "Next up: {0} ({1}) with {2}.",
       "Als Nächstes: {0} ({1}) — zuletzt wollte {2} Mitglied werden.": "Next up: {0} ({1}) — most recently, {2} wanted to become a member.",
       "Angemeldete Personen": "Registered people",
+      "Anmelden": "Register",
+      "Bitte öffne den Link oder scanne den QR-Code deiner Veranstaltung, um dich anzumelden.": "Please open the link or scan the QR code for your event to register.",
+      "Danke für dein Interesse!": "Thanks for your interest!",
+      "Danke, du bist angemeldet!": "Thanks, you're registered!",
+      "Das hat leider nicht geklappt. Bitte versuche es noch einmal.": "That didn't work. Please try again.",
+      "Das hat nicht geklappt. Bitte versuche es noch einmal.": "That didn't work. Please try again.",
+      "Die Anmeldung für diese Veranstaltung ist geschlossen.": "Registration for this event is closed.",
+      "Dieser Link ist nicht mehr gültig. Bitte den aktuellen Link oder QR-Code verwenden.": "This link is no longer valid. Please use the current link or QR code.",
       "Ein QR-Code für alle — bildschirmfüllend zum Beispiel am Empfang.": "One QR code for everyone — full screen, for example at reception.",
       "Erste Veranstaltung anlegen": "Create first event",
       "Interessierte warten auf dich": "Interested people are waiting for you",
+      "Keine Verbindung — deine Eingaben sind gesichert.": "No connection — your entries are saved.",
       "Keine kommende Veranstaltung geplant.": "No upcoming event scheduled.",
       "Keine kommende Veranstaltung — zuletzt wollte {0} Mitglied werden.": "No upcoming event — most recently, {0} wanted to become a member.",
       "Keine kommende Veranstaltung. Lege eine an, um Anmeldungen zu sammeln.": "No upcoming event. Create one to collect registrations.",
       "Kommende Veranstaltungen": "Upcoming events",
       "Lege deine erste Veranstaltung an — dann bekommt sie ihren eigenen Anmelde-QR-Code.": "Create your first event — it will get its own sign-up QR code.",
+      "Melde dich mit deinem Namen und der Anzahl der Personen an.": "Register with your name and the number of people.",
+      "Mitglied werden": "Become a member",
       "Mitgliedsanfragen": "Membership requests",
       "Neue Mitgliedsanfragen": "New membership requests",
       "Neue Veranstaltung": "New event",
@@ -23,8 +35,14 @@
       "QR-Code zeigen": "Show QR code",
       "Seite „Mitglied werden“": "\"Become a member\" page",
       "Tippen, um auch vergangene zu zeigen": "Tap to also show past events",
+      "Trage dich ein und sag uns, welche Sportart dich interessiert.": "Sign up and tell us which sport you're interested in.",
       "Vergangene werden mitgezeigt": "Past events are included",
-      "in {0} für kommende Termine": "in {0} for upcoming dates"
+      "Weitere Person anmelden": "Register another person",
+      "Weitere Person eintragen": "Add another person",
+      "Wir melden uns bald per E-Mail bei dir.": "We'll get back to you by email soon.",
+      "Zur Veranstaltung anmelden": "Register for event",
+      "in {0} für kommende Termine": "in {0} for upcoming dates",
+      "{0} — {1} Person(en) für {2}": "{0} — {1} person(s) for {2}"
     }
   },
   "v": 1
