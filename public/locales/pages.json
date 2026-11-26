@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "en": {
+      "Alle Veranstaltungen": "All events",
+      "Als Nächstes: {0} ({1}) mit {2}.": "Next up: {0} ({1}) with {2}.",
+      "Als Nächstes: {0} ({1}) — zuletzt wollte {2} Mitglied werden.": "Next up: {0} ({1}) — most recently, {2} wanted to become a member.",
+      "Angemeldete Personen": "Registered people",
+      "Ein QR-Code für alle — bildschirmfüllend zum Beispiel am Empfang.": "One QR code for everyone — full screen, for example at reception.",
+      "Erste Veranstaltung anlegen": "Create first event",
+      "Interessierte warten auf dich": "Interested people are waiting for you",
+      "Keine kommende Veranstaltung geplant.": "No upcoming event scheduled.",
+      "Keine kommende Veranstaltung — zuletzt wollte {0} Mitglied werden.": "No upcoming event — most recently, {0} wanted to become a member.",
+      "Keine kommende Veranstaltung. Lege eine an, um Anmeldungen zu sammeln.": "No upcoming event. Create one to collect registrations.",
+      "Kommende Veranstaltungen": "Upcoming events",
+      "Lege deine erste Veranstaltung an — dann bekommt sie ihren eigenen Anmelde-QR-Code.": "Create your first event — it will get its own sign-up QR code.",
+      "Mitgliedsanfragen": "Membership requests",
+      "Neue Mitgliedsanfragen": "New membership requests",
+      "Neue Veranstaltung": "New event",
+      "Noch keine Anfrage": "No requests yet",
+      "Noch keine Anfrage — zeig den QR-Code am Empfang.": "No requests yet — show the QR code at reception.",
+      "Noch keine Anmeldung — zeig den QR-Code.": "No registrations yet — show the QR code.",
+      "Personen": "People",
+      "QR-Code zeigen": "Show QR code",
+      "Seite „Mitglied werden“": "\"Become a member\" page",
+      "Tippen, um auch vergangene zu zeigen": "Tap to also show past events",
+      "Vergangene werden mitgezeigt": "Past events are included",
+      "in {0} für kommende Termine": "in {0} for upcoming dates"
+    }
+  },
+  "v": 1
+}
